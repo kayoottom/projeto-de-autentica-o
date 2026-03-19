@@ -1,4 +1,4 @@
-# Nexus — Auth App
+# Auth App
 
 Projeto React + TypeScript com autenticação de usuários usando CSS Modules.
 
